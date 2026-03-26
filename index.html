@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deco by Ntlanhla | Luxury Event Planning in Johannesburg</title>
+  <meta name="description" content="Deco by Ntlanhla is Johannesburg's premier luxury event planner. We craft unforgettable weddings, corporate events, and celebrations in Maboneng and across Gauteng.">
+  <meta name="keywords" content="event planner Johannesburg, luxury event planning Gauteng, wedding planner Maboneng, corporate events Johannesburg, Deco by Ntlanhla">
+  <meta property="og:title" content="Deco by Ntlanhla | Luxury Event Planning Johannesburg">
+  <meta property="og:description" content="We turn your vision into an unforgettable experience. Premium event planning in Johannesburg.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID');
+  </script>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Deco by Ntlanhla</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li>
+      <a href="#contact" class="nav-cta btn btn-primary"
+         onclick="trackCTA('nav-book')"
+         style="padding:0.6rem 1.5rem;font-size:0.72rem;">
+        Book a Consultation
+      </a>
+    </li>
+  </ul>
+  <div class="hamburger" id="menuBtn" onclick="openMobileNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- Mobile Navigation Panel -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="closeMobileNav()">✕</button>
+  <a href="#services"  onclick="closeMobileNav()">Services</a>
+  <a href="#portfolio" onclick="closeMobileNav()">Portfolio</a>
+  <a href="#process"   onclick="closeMobileNav()">Process</a>
+  <a href="#about"     onclick="closeMobileNav()">About</a>
+  <a href="#contact"   onclick="closeMobileNav()">Book a Consultation</a>
+</div>
+<div class="nav-overlay" id="navOverlay" onclick="closeMobileNav()"></div>
+
+
+<!-- ════════════════════════════════════════
+     HERO — VIDEO SLIDESHOW
+════════════════════════════════════════ -->
+<section id="hero">
+
+  <!-- Video Slideshow Background -->
+  <div class="hero-video-wrap">
+
+    <!-- Slide 1 · Wedding -->
+    <div class="hero-video-slide active" id="slide-0">
+      <video id="vid-0" autoplay muted playsinline preload="auto" loop
+        src="wedding.mp4">
+      </video>
+    </div>
+
+    <!-- Slide 2 · Birthday Party -->
+    <div class="hero-video-slide" id="slide-1">
+      <video id="vid-1" muted playsinline preload="none" loop
+        src="party.mp4"> 
+      </video>
+    </div>
+
+    <!-- Slide 3 · Corporate Event -->
+    <div class="hero-video-slide" id="slide-2">
+      <video id="vid-2" muted playsinline preload="none" loop
+        src="decor.mp4">
+      </video>
+    </div>
+
+    <!-- Cinematic vignette keeps text readable -->
+    <div class="hero-video-vignette"></div>
+  </div>
+
+  <!-- Slide label — bottom right -->
+  <div class="hero-slide-tag visible" id="heroSlideTag"></div>
+
+  <!-- Progress dots — bottom right -->
+  <div class="hero-dots">
+    <div class="hero-dot active" onclick="goToSlide(0)"><div class="hero-dot-fill"></div></div>
+    <div class="hero-dot"        onclick="goToSlide(1)"><div class="hero-dot-fill"></div></div>
+    <div class="hero-dot"        onclick="goToSlide(2)"><div class="hero-dot-fill"></div></div>
+  </div>
+
+  <!-- Hero Text -->
+  <div class="hero-content">
+    <div class="hero-eyebrow">Johannesburg's Premier Event Planner</div>
+    <h1 class="hero-headline">
+      Your Vision,<br><em>Beautifully</em><br>Brought to Life
+    </h1>
+    <p class="hero-sub">
+      From intimate celebrations to grand corporate affairs — Deco by Ntlanhla transforms
+      moments into timeless memories, crafted with artistry and executed with flawless precision.
+    </p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn btn-primary" onclick="trackCTA('hero-quote')">Get Your Free Quote</a>
+      <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+    </div>
+  </div>
+
+
+</section>
+
+
+<!-- ════════════════════════════════════════
+     MARQUEE
+════════════════════════════════════════ -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-item">Weddings</div>
+    <div class="marquee-item">Corporate Events</div>
+    <div class="marquee-item">Birthday Celebrations</div>
+    <div class="marquee-item">Baby Showers</div>
+    <div class="marquee-item">Matric Farewells</div>
+    <div class="marquee-item">Social Gatherings</div>
+    <div class="marquee-item">Brand Activations</div>
+    <div class="marquee-item">Johannesburg</div>
+    <div class="marquee-item">Weddings</div>
+    <div class="marquee-item">Corporate Events</div>
+    <div class="marquee-item">Birthday Celebrations</div>
+    <div class="marquee-item">Baby Showers</div>
+    <div class="marquee-item">Matric Farewells</div>
+    <div class="marquee-item">Social Gatherings</div>
+    <div class="marquee-item">Brand Activations</div>
+    <div class="marquee-item">Johannesburg</div>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════
+     STATS
+════════════════════════════════════════ -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item fade-up">
+        <div class="stat-number">20<span style="font-size:2rem">+</span></div>
+        <div class="stat-label">Events Executed</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-1">
+        <div class="stat-number">5<span style="font-size:2rem">★</span></div>
+        <div class="stat-label">Client Rating</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-2">
+        <div class="stat-number">6<span style="font-size:2rem">+</span></div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+      <div class="stat-item fade-up fade-up-delay-3">
+        <div class="stat-number">100<span style="font-size:2rem">%</span></div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════ -->
+<section id="trust">
+  <div class="container">
+    <div class="trust-header fade-up">
+      <span class="section-label">What Clients Say</span>
+      <h2 class="section-title">Real Stories.<br>Real Memories.</h2>
+      <div class="divider center"></div>
+    </div>
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card fade-up">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"Ntlanhla understood our vision from the very first meeting. Our wedding day was absolutely flawless — every detail was perfect. Our guests are still talking about it months later."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">T</div>
+          <div>
+            <div class="author-name">Thandi Mokoena</div>
+            <div class="author-event">Wedding, Sandton — 2024</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-up fade-up-delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"Professional, creative, and stress-free. Deco by Ntlanhla handled our corporate gala with exceptional attention to detail. The décor elevated our brand beautifully."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">K</div>
+          <div>
+            <div class="author-name">Kagiso Dlamini</div>
+            <div class="author-event">Corporate Gala, Maboneng — 2024</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card fade-up fade-up-delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-quote">"From concept to clean-up, everything was handled seamlessly. My daughter's sweet 16 was a dream come true. Ntlanhla has a magical eye for detail and a calming presence."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">N</div>
+          <div>
+            <div class="author-name">Nomvula Sithole</div>
+            <div class="author-event">Birthday Celebration, Johannesburg — 2023</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="social-proof fade-up">
+      <div class="proof-item">
+        <div class="proof-logo">📘 Facebook</div>
+        <div style="font-size:0.75rem;color:var(--text-light);margin-top:0.4rem;">deco by nhlanhla</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-logo">📸 Instagram</div>
+        <div style="font-size:0.75rem;color:var(--text-light);margin-top:0.4rem;">@deco_by_ntlanhla</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-logo">📍 Maboneng</div>
+        <div style="font-size:0.75rem;color:var(--text-light);margin-top:0.4rem;">Johannesburg, Gauteng</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-logo">⭐ Google</div>
+        <div style="font-size:0.75rem;color:var(--text-light);margin-top:0.4rem;">Top Rated Event Planner</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     SERVICES — WHAT WE OFFER
+════════════════════════════════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header fade-up">
+      <div>
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Every Event,<br>Perfectly Crafted</h2>
+        <div class="divider"></div>
+      </div>
+      <p class="services-intro">
+        Whether you're planning an intimate dinner or a grand celebration, we bring the same
+        level of artistry, precision, and passion to every occasion. No event is too large or
+        too personal — every detail matters.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- 1 · WEDDING -->
+      <div class="service-card fade-up">
+        <div class="service-card-bg"
+             style="background-image:url(wedding.png);
+                    background-position:center 30%;">
+        </div>
+        <div class="service-card-overlay"></div>
+        <div class="service-card-number">01</div>
+        <div class="service-tag">Weddings</div>
+        <div class="service-card-body">
+          <div class="service-icon">💍</div>
+          <div class="service-card-divider"></div>
+          <div class="service-name">Wedding Planning &amp; Décor</div>
+          <p class="service-desc">Your love story deserves a breathtaking setting. We design and coordinate weddings that reflect your unique personality — from floral installations to full venue transformation.</p>
+          <a href="#contact" class="service-link" onclick="trackCTA('service-wedding')">Enquire Now</a>
+        </div>
+      </div>
+
+      <!-- 2 · BIRTHDAY -->
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="service-card-bg"
+             style="background-image:url(party.png);
+                    background-position:center 40%;">
+        </div>
+        <div class="service-card-overlay"></div>
+        <div class="service-card-number">02</div>
+        <div class="service-tag">Birthdays</div>
+        <div class="service-card-body">
+          <div class="service-icon">🎂</div>
+          <div class="service-card-divider"></div>
+          <div class="service-name">Birthday Celebrations</div>
+          <p class="service-desc">From sweet 16s to milestone 50ths, we create birthday celebrations that feel tailored, luxurious, and absolutely unforgettable. Every detail curated with love.</p>
+          <a href="#contact" class="service-link" onclick="trackCTA('service-birthday')">Enquire Now</a>
+        </div>
+      </div>
+
+      <!-- 3 · CORPORATE -->
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="service-card-bg"
+             style="background-image:url('https://images.pexels.com/photos/1181396/pexels-photo-1181396.jpeg?auto=compress&cs=tinysrgb&w=1200');
+                    background-position:center 20%;">
+        </div>
+        <div class="service-card-overlay"></div>
+        <div class="service-card-number">03</div>
+        <div class="service-tag">Corporate</div>
+        <div class="service-card-body">
+          <div class="service-icon">🏢</div>
+          <div class="service-card-divider"></div>
+          <div class="service-name">Corporate Events</div>
+          <p class="service-desc">Impress clients, motivate teams, and elevate your brand with professionally planned corporate events, product launches, galas, and year-end functions.</p>
+          <a href="#contact" class="service-link" onclick="trackCTA('service-corporate')">Enquire Now</a>
+        </div>
+      </div>
+
+      <!-- 4 · BABY SHOWER -->
+      <div class="service-card fade-up">
+        <div class="service-card-bg"
+             style="background-image:url(shower.png);
+                    background-position:center 35%;">
+        </div>
+        <div class="service-card-overlay"></div>
+        <div class="service-card-number">04</div>
+        <div class="service-tag">Baby Showers</div>
+        <div class="service-card-body">
+          <div class="service-icon">🍼</div>
+          <div class="service-card-divider"></div>
+          <div class="service-name">Baby Showers &amp; Gender Reveals</div>
+          <p class="service-desc">Celebrate new beginnings with sweet, elegant, and joyful events that capture the magic of new life. Custom themes, beautiful décor, and seamless coordination.</p>
+          <a href="#contact" class="service-link" onclick="trackCTA('service-babyshower')">Enquire Now</a>
+        </div>
+      </div>
+
+      <!-- 5 · MATRIC FAREWELL -->
+      <div class="service-card fade-up fade-up-delay-1">
+        <div class="service-card-bg"
+             style="background-image:url('https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=1200');
+                    background-position:center 25%;">
+        </div>
+        <div class="service-card-overlay"></div>
+        <div class="service-card-number">05</div>
+        <div class="service-tag">Matric &amp; Graduations</div>
+        <div class="service-card-body">
+          <div class="service-icon">🎓</div>
+          <div class="service-card-divider"></div>
+          <div class="service-name">Matric Farewells &amp; Graduations</div>
+          <p class="service-desc">Mark life's milestones in grand style. We plan and style matric balls and graduation celebrations that create memories students and families will treasure forever.</p>
+          <a href="#contact" class="service-link" onclick="trackCTA('service-matric')">Enquire Now</a>
+        </div>
+      </div>
+
+      <!-- 6 · DÉCOR & STYLING -->
+      <div class="service-card fade-up fade-up-delay-2">
+        <div class="service-card-bg"
+             style="background-image:url(decor.png);
+                    background-position:center 50%;">
+        </div>
+        <div class="service-card-overlay"></div>
+        <div class="service-card-number">06</div>
+        <div class="service-tag">Décor &amp; Styling</div>
+        <div class="service-card-body">
+          <div class="service-icon">✨</div>
+          <div class="service-card-divider"></div>
+          <div class="service-name">Event Décor &amp; Styling Only</div>
+          <p class="service-desc">Already have a planner? Let us handle the visual magic. We offer standalone décor and styling services — transforming any venue into a stunning, photo-worthy space.</p>
+          <a href="#contact" class="service-link" onclick="trackCTA('service-decor')">Enquire Now</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     MID-PAGE CTA
+════════════════════════════════════════ -->
+<div style="background:var(--ivory-dark);padding:3rem 0;text-align:center;" class="fade-up">
+  <div class="container">
+    <p style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--brown-deep);margin-bottom:1.5rem;">
+      Ready to start planning your perfect event?
+    </p>
+    <a href="#contact" class="btn btn-dark" onclick="trackCTA('mid-cta')">Book a Free Consultation</a>
+    <p style="font-size:0.75rem;color:var(--text-light);margin-top:1rem;letter-spacing:0.1em;">
+      <span class="urgency-dot"></span>Limited event dates available — secure yours today
+    </p>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════
+     PROCESS — HOW WE WORK
+════════════════════════════════════════ -->
+<section id="process">
+  <div class="container">
+    <div class="process-header fade-up">
+      <span class="section-label">How We Work</span>
+      <h2 class="section-title">Your Event, Simplified</h2>
+      <div class="divider center"></div>
+      <p class="process-sub">
+        We've designed a seamless, stress-free experience so you can focus on enjoying every
+        moment — and leave the details to us.
+      </p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step fade-up">
+        <div class="step-number">01</div>
+        <div class="step-title">Discovery Call</div>
+        <p class="step-desc">We start with a free consultation to understand your vision, budget, guest count, and the feeling you want your event to evoke.</p>
+      </div>
+      <div class="process-step fade-up fade-up-delay-1">
+        <div class="step-number">02</div>
+        <div class="step-title">Concept &amp; Proposal</div>
+        <p class="step-desc">We craft a bespoke event concept complete with mood board, theme direction, vendor recommendations, and a transparent budget proposal.</p>
+      </div>
+      <div class="process-step fade-up fade-up-delay-2">
+        <div class="step-number">03</div>
+        <div class="step-title">Execution &amp; Setup</div>
+        <p class="step-desc">Our team manages every logistics detail, coordinates all vendors, and transforms your venue to bring the concept to life — flawlessly.</p>
+      </div>
+      <div class="process-step fade-up fade-up-delay-3">
+        <div class="step-number">04</div>
+        <div class="step-title">Your Perfect Day</div>
+        <p class="step-desc">You arrive, you enjoy, you create memories. We're on-site from start to finish ensuring everything runs smoothly while you celebrate.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     PORTFOLIO
+════════════════════════════════════════ -->
+<section id="portfolio">
+  <div class="container">
+    <div class="portfolio-header fade-up">
+      <div>
+        <span class="section-label">Our Work</span>
+        <h2 class="section-title">Moments We've<br>Made Unforgettable</h2>
+      </div>
+      <a href="https://www.instagram.com/deco_by_ntlanhla/" target="_blank"
+         class="btn btn-dark" onclick="trackCTA('portfolio-instagram')">
+        See More on Instagram →
+      </a>
+    </div>
+    <div class="portfolio-grid fade-up">
+      <div class="p-item" style="background-image:url('wedding.png'); background-size:cover; background-position:center;">
+        <div class="p-overlay"><div class="p-info"><div class="p-name">The Mokoena Wedding</div><div class="p-type">Wedding · Sandton 2024</div></div></div>
+      </div>
+      <div class="p-item" style="background-image:url('party.png'); background-size:cover; background-position:center;">
+        <div class="p-overlay"><div class="p-info"><div class="p-name">Luxury 30th Birthday</div><div class="p-type">Birthday · Maboneng 2024</div></div></div>
+      </div>
+      <div class="p-item" style="background-image:url('decor.png'); background-size:cover; background-position:center;">
+        <div class="p-overlay"><div class="p-info"><div class="p-name">Annual Awards Gala</div><div class="p-type">Corporate · Johannesburg 2024</div></div></div>
+      </div>
+      <div class="p-item" style="background-image:url('baby-shower.png'); background-size:cover; background-position:center;">
+        <div class="p-overlay"><div class="p-info"><div class="p-name">Blush Baby Shower</div><div class="p-type">Baby Shower · 2023</div></div></div>
+      </div>
+      <div class="p-item" style="background-image:url('party1.png'); background-size:cover; background-position:center;">
+        <div class="p-overlay"><div class="p-info"><div class="p-name">Class of 2023 Matric Ball</div><div class="p-type">Matric Farewell · 2023</div></div></div>
+      </div>
+      <div class="p-item" style="background-image:url('bridal.png'); background-size:cover; background-position:center;">
+        <div class="p-overlay"><div class="p-info"><div class="p-name">Brand Launch Evening</div><div class="p-type">Brand Activation · 2023</div></div></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:3rem;" class="fade-up">
+      <p style="font-size:0.85rem;color:var(--text-light);margin-bottom:1.5rem;">📸 Browse our full portfolio on social media</p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="https://www.instagram.com/deco_by_ntlanhla/" target="_blank"
+           class="btn btn-primary" onclick="trackCTA('instagram-link')">Instagram Portfolio</a>
+        <a href="https://www.facebook.com/decobynhlanhla/" target="_blank"
+           class="btn btn-outline" style="color:var(--brown-deep);border-color:var(--brown);"
+           onclick="trackCTA('facebook-link')">Facebook Gallery</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-image fade-up">
+        <div class="about-img-box">
+          <img class="about-img" src="founder.png" alt="Photo of Ntlanhla" />
+        </div>
+        <div class="about-badge">
+          <div class="badge-number">6+</div>
+          <div class="badge-text">Years of<br>Excellence</div>
+        </div>
+      </div>
+
+      <div class="about-body fade-up fade-up-delay-1">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Where Passion<br>Meets Precision</h2>
+        <div class="divider"></div>
+        <p class="about-text">
+          Deco by Ntlanhla was born from a deeply personal belief: that every person deserves to have
+          their most meaningful moments celebrated in extraordinary ways. What started as a passion for
+          beautiful spaces and meaningful celebrations has grown into one of Johannesburg's most trusted
+          event planning companies.
+        </p>
+        <p class="about-text">
+          Based in the vibrant heart of Maboneng, Johannesburg, we bring a blend of African elegance,
+          modern design sensibility, and meticulous execution to every event we touch. From intimateii
+
+          
+          gatherings to large-scale productions, we pour our hearts into every detail.
+        </p>
+        <p class="about-text">
+          Our clients don't just hire an event planner — they gain a creative partner who listens deeply,
+          thinks strategically, and delivers beyond expectations every single time.
+        </p>
+        <div class="about-values">
+          <div class="value-item"><div class="value-dot"></div><div class="value-text">Creative Excellence</div></div>
+          <div class="value-item"><div class="value-dot"></div><div class="value-text">Client-First Approach</div></div>
+          <div class="value-item"><div class="value-dot"></div><div class="value-text">Flawless Execution</div></div>
+          <div class="value-item"><div class="value-dot"></div><div class="value-text">Transparent Pricing</div></div>
+        </div>
+        <div class="about-social" aria-label="Social links">
+          <a href="https://www.instagram.com/deco_by_ntlanhla/" target="_blank" class="social-link" aria-label="Instagram">
+            <div class="social-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.75 2.25C5.45 2.25 3.5 4.2 3.5 6.5V17.5C3.5 19.8 5.45 21.75 7.75 21.75H16.25C18.55 21.75 20.5 19.8 20.5 17.5V6.5C20.5 4.2 18.55 2.25 16.25 2.25H7.75ZM12 7.5C14.07 7.5 15.75 9.18 15.75 11.25C15.75 13.32 14.07 15 12 15C9.93 15 8.25 13.32 8.25 11.25C8.25 9.18 9.93 7.5 12 7.5ZM17.5 6.25C17.775 6.25 18 6.475 18 6.75C18 7.025 17.775 7.25 17.5 7.25C17.225 7.25 17 7.025 17 6.75C17 6.475 17.225 6.25 17.5 6.25Z"/>
+              </svg>
+            </div>
+          </a>
+          <a href="https://www.facebook.com/decobynhlanhla/" target="_blank" class="social-link" aria-label="Facebook">
+            <div class="social-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M13.5 21.75V13.5H16.5L17.25 10.5H13.5V8.25C13.5 7.545 13.695 7.125 14.625 7.125H17.25V4.125C17.25 4.125 15.9 4 14.55 4C11.85 4 10.125 5.445 10.125 8.1V10.5H7.5V13.5H10.125V21.75H13.5Z"/>
+              </svg>
+            </div>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     CTA BANNER
+════════════════════════════════════════ -->
+<section id="cta-banner">
+  <div class="container">
+    <div class="cta-content fade-up">
+      <span class="section-label" style="justify-content:center;display:block;">Don't Wait</span>
+      <h2 class="cta-title">Your Perfect Event<br>Starts with <em>One Call</em></h2>
+      <p class="cta-sub">
+        Let's turn your vision into reality. Book your free consultation today — our event calendar fills up fast.
+      </p>
+      <a href="#contact" class="btn btn-primary"
+         style="font-size:1rem;padding:1.2rem 3rem;"
+         onclick="trackCTA('main-cta-banner')">
+        Get Your Free Quote Today
+      </a>
+      <p class="cta-urgency">
+        <span class="urgency-dot"></span>Limited spots available — Johannesburg's most sought-after event planner
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:4rem;" class="fade-up">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title">Let's Create Something<br>Extraordinary Together</h2>
+      <div class="divider center"></div>
+    </div>
+    <div class="contact-grid">
+
+      <!-- Contact Info -->
+      <div class="fade-up">
+        <div class="contact-info-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <span class="contact-value">Madison St, Maboneng, Johannesburg, 2100</span>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <a href="tel:0683661586" class="contact-value">068 366 1586</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">⏰</div>
+          <div>
+            <div class="contact-label">Hours</div>
+            <span class="contact-value">Mon–Fri: 8am – 4pm</span>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon">📸</div>
+          <div>
+            <div class="contact-label">Follow Us</div>
+            <a href="https://www.instagram.com/deco_by_ntlanhla/" target="_blank" class="contact-value">
+              @deco_by_ntlanhla
+            </a>
+          </div>
+        </div>
+        <a href="https://wa.me/27683661586?text=Hi%20Deco%20by%20Ntlanhla!%20I%27d%20like%20to%20enquire%20about%20event%20planning."
+           target="_blank" class="wa-btn" onclick="trackCTA('whatsapp')">
+          <span>💬</span> Chat on WhatsApp
+        </a>
+        <div class="map-embed">
+          <iframe
+            src="https://www.google.com/maps?q=Madison+St,+Maboneng,+Johannesburg+2100&output=embed"
+            width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="fade-up fade-up-delay-1">
+        <form class="contact-form" onsubmit="handleSubmit(event)" data-ga-form="contact">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">First Name</label>
+              <input type="text" class="form-input" placeholder="Your first name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name</label>
+              <input type="text" class="form-input" placeholder="Your last name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-input" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-input" placeholder="+27 xx xxx xxxx">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Event Type</label>
+            <select class="form-select form-input">
+              <option value="">Select event type...</option>
+              <option>Wedding</option>
+              <option>Birthday Celebration</option>
+              <option>Corporate Event</option>
+              <option>Baby Shower / Gender Reveal</option>
+              <option>Matric Farewell / Graduation</option>
+              <option>Décor &amp; Styling Only</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Event Date</label>
+              <input type="date" class="form-input">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Guest Count</label>
+              <input type="text" class="form-input" placeholder="e.g. 50–100">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Tell Us About Your Vision</label>
+            <textarea class="form-textarea" placeholder="Describe your dream event, theme ideas, budget range..."></textarea>
+          </div>
+          <button type="submit" class="form-submit" onclick="trackCTA('contact-form-submit')">
+            Send My Enquiry →
+          </button>
+          <p style="font-size:0.75rem;color:var(--text-light);text-align:center;margin-top:0.5rem;">
+            We respond within 24 hours
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">Deco by Ntlanhla</div>
+        <p class="footer-tagline">Johannesburg's premier luxury event planning studio. Creating extraordinary experiences across Gauteng since 2018.</p>
+        <div style="display:flex;gap:1rem;margin-top:1.5rem;">
+          <a href="https://www.instagram.com/deco_by_ntlanhla/" target="_blank"
+             style="color:rgba(255,242,225,0.4);text-decoration:none;font-size:1.2rem;">📸</a>
+          <a href="https://www.facebook.com/decobynhlanhla/" target="_blank"
+             style="color:rgba(255,242,225,0.4);text-decoration:none;font-size:1.2rem;">📘</a>
+          <a href="https://wa.me/27683661586" target="_blank"
+             style="color:rgba(255,242,225,0.4);text-decoration:none;font-size:1.2rem;">💬</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-heading">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Wedding Planning</a></li>
+          <li><a href="#services">Birthday Celebrations</a></li>
+          <li><a href="#services">Corporate Events</a></li>
+          <li><a href="#services">Baby Showers</a></li>
+          <li><a href="#services">Matric Farewells</a></li>
+          <li><a href="#services">Event Décor Only</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-heading">Company</div>
+        <ul class="footer-links">
+          <li><a href="#about">About Ntlanhla</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#process">How We Work</a></li>
+          <li><a href="#trust">Testimonials</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-heading">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:0683661586">068 366 1586</a></li>
+          <li><a href="https://wa.me/27683661586">WhatsApp Us</a></li>
+          <li><a href="#">Madison St, Maboneng</a></li>
+          <li><a href="#">Johannesburg, 2100</a></li>
+          <li style="margin-top:0.8rem;">
+            <a href="#contact" style="color:var(--brown);font-weight:500;">Book a Consultation →</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Deco by Ntlanhla. All rights reserved. | Maboneng, Johannesburg, Gauteng.</div>
+      <div class="footer-credit">Designed by AYEYE Creative Agency</div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- JavaScript — loaded at end of body for performance -->
+<script src="main.js"></script>
+
+</body>
+</html>
